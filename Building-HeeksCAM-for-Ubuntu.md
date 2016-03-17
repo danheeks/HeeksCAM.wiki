@@ -18,6 +18,7 @@ sudo apt-get install git build-essential debhelper cmake libboost-python-dev lib
 
 ```
 git clone https://github.com/danheeks/heekscam.git
+
 cd heekscam
 ```
 
